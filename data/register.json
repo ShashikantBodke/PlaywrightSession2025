@@ -1,0 +1,23 @@
+[
+    {
+        "firstName": "Shashi",
+        "lastName": "Bodke",
+        "telephone": "1234567890",
+        "password":"Test@123",
+        "subscribeNewsletter":"Yes"
+    },
+    {
+        "firstName": "Megha",
+        "lastName": "Bodke",
+        "telephone": "1234567890",
+        "password":"Test@1234",
+        "subscribeNewsletter":"No"
+    },
+    {
+        "firstName": "Vaibahv",
+        "lastName": "Avhad",
+        "telephone": "1234567890",
+        "password":"Test@1235",
+        "subscribeNewsletter":"Yes"
+    }
+]
